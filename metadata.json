@@ -1,0 +1,6 @@
+{
+  "name": "Sunrise Photobook Production",
+  "description": "Premium photobook production, luxury wedding albums, and fine-art photo printing lab in Jaipur, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

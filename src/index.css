@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-gold-50: #FAF7F0;
+  --color-gold-100: #F4EEDF;
+  --color-gold-200: #E6D7B7;
+  --color-gold-300: #D4BC88;
+  --color-gold-400: #C4A562;
+  --color-gold-500: #B89B5E;
+  --color-gold-600: #9C7E41;
+  --color-gold-700: #7B612E;
+  --color-gold-800: #5D4924;
+
+  --color-ivory-50: #FDFAF5;
+  --color-ivory-100: #F8F5EE;
+  --color-ivory-200: #EFE9DC;
+  --color-ivory-300: #E2D9C5;
+
+  --color-charcoal-950: #0E0E0E;
+  --color-charcoal-900: #141414;
+  --color-charcoal-850: #1C1C1C;
+  --color-charcoal-800: #242424;
+  --color-charcoal-700: #363636;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #171717;
+    background-color: #F8F5EE;
+  }
+
+  ::selection {
+    background: #B89B5E;
+    color: #FFFFFF;
+  }
+}
+
+.font-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-display {
+  font-family: "Cinzel", "Cormorant Garamond", Georgia, serif;
+}
+
+.font-sans {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Custom subtle luxury paper grain overlay effect */
+.bg-grain {
+  background-image: radial-gradient(rgba(184, 155, 94, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.bg-dark-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Luxury text shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #D4BC88 0%, #B89B5E 50%, #FAF7F0 80%, #C4A562 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hide scrollbar for clean horizontal album showcase */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
